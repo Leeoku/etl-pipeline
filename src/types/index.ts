@@ -1,0 +1,1 @@
+export { PostArraySchema,type Post} from "./post"

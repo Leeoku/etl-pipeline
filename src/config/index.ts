@@ -1,0 +1,1 @@
+export const sourceApiUrl = "https://jsonplaceholder.typicode.com/posts";
